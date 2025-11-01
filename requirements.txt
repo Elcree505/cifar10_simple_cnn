@@ -1,0 +1,17 @@
+# requirements.txt
+
+# Core
+torch==2.4.1
+torchvision==0.19.1
+torchaudio==2.4.1
+
+# Image processing
+pillow>=10.0.0
+
+# Math
+sympy
+matplotlib
+
+# Jupyter environment
+jupyterlab
+ipykernel
