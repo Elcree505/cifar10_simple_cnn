@@ -1,14 +1,9 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Virtual envs
+# venvs
 .venv/
 venv/
 env/
 
-# Data / models / binaries
+# data / archives / big binaries
 data/
 datasets/
 *.tar
@@ -21,3 +16,7 @@ datasets/
 *.pth
 *.onnx
 *.ckpt
+
+# Python cache
+__pycache__/
+*.py[cod]
