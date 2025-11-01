@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Data / models / binaries
+data/
+datasets/
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.dll
+*.lib
+*.pt
+*.pth
+*.onnx
+*.ckpt
