@@ -1,9 +1,6 @@
-# venvs
 .venv/
 venv/
 env/
-
-# data / archives / big binaries
 data/
 datasets/
 *.tar
@@ -16,7 +13,5 @@ datasets/
 *.pth
 *.onnx
 *.ckpt
-
-# Python cache
 __pycache__/
 *.py[cod]
